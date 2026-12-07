@@ -131,7 +131,7 @@ main.container {
 .project-description a:not(.btn-cta, .btn-outline) {
   color: var(--color-accent-strong);
   font-weight: 600;
-  text-decoration-color: rgba(68, 55, 131, 0.35);
+  text-decoration-color: rgba(41, 72, 61, 0.35);
   text-underline-offset: 0.22em;
 }
 
@@ -319,3 +319,5 @@ footer {
 }
 
 
+
+.page-title,.project-description h2 { font-weight:400; }.project-description { box-shadow:none; }.project-back { display:block; width:fit-content; margin:0 auto 24px; font-size:.9rem; }.project-figure { max-width:820px; margin:0 auto 28px; }.project-figure img { width:100%; max-height:440px; object-fit:contain; background:white; border:1px solid var(--color-border); border-radius:var(--radius); }

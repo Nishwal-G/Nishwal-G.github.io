@@ -113,7 +113,7 @@
 .about-copy a {
   color: var(--color-accent-strong);
   font-weight: 600;
-  text-decoration-color: rgba(68, 55, 131, 0.35);
+  text-decoration-color: rgba(41, 72, 61, 0.35);
   text-underline-offset: 0.22em;
 }
 
@@ -227,3 +227,5 @@
 
 
 
+
+.about-heading h1 { font-weight:400; }.about-copy { background:transparent; border:0; box-shadow:none; max-width:760px; padding-inline:clamp(10px,3vw,32px); }.about-copy h2 { text-align:left; }.about-copy h2::after { margin-left:0; background:var(--color-bronze); }.about-copy blockquote p { font-family:var(--font-display); }

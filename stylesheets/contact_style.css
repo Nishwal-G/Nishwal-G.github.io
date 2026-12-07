@@ -96,7 +96,7 @@
 .contact-link:hover {
   color: var(--color-heading);
   background: var(--color-surface);
-  border-color: rgba(91, 74, 168, 0.38);
+  border-color: rgba(65, 105, 93, 0.38);
   box-shadow: var(--shadow-sm);
   transform: translateY(-2px);
 }
@@ -303,3 +303,5 @@
 
 
 
+
+.contact-heading h1 { font-weight:400; }.contact-intro h2,.form-panel h2 { font-weight:400; }

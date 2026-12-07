@@ -188,7 +188,7 @@
 }
 
 .interest-card:hover {
-  border-color: #c8bedd;
+  border-color: #a2b7a8;
   box-shadow: var(--shadow-md);
   transform: translateY(-3px);
 }
@@ -234,7 +234,7 @@
 }
 
 .work-card:hover {
-  border-color: #c8bedd;
+  border-color: #a2b7a8;
   box-shadow: var(--shadow-md);
   transform: translateY(-3px);
 }
@@ -298,7 +298,7 @@
   background: var(--color-accent-strong);
   background-image:
     radial-gradient(circle at 80% 0%, rgba(255, 255, 255, 0.1), transparent 28rem),
-    linear-gradient(120deg, #383148, var(--color-accent-strong));
+    linear-gradient(120deg, #26342f, var(--color-accent-strong));
   color: rgba(252, 250, 246, 0.84);
 }
 
@@ -307,7 +307,7 @@
 }
 
 .profile-callout .eyebrow {
-  color: #d8d1ef;
+  color: #dce8dc;
 }
 
 .profile-callout h2 {
@@ -501,4 +501,26 @@
 
 
 
+
+
+/* Homepage editorial refinements */
+.hero { min-height: auto; padding-block: clamp(48px,7vw,92px); grid-template-columns: minmax(0,1.3fr) minmax(260px,.7fr); }
+.hero h1 { font-weight: 400; font-size: clamp(2.8rem,5.8vw,5.2rem); letter-spacing: -.045em; max-width: 15ch; }
+.portrait-frame { border-radius: 8px; box-shadow: none; }
+.portrait-frame::after { border-width: 0; }
+.academic-logo { width: 46px; height: 46px; flex-basis: 46px; margin-left: 0; }
+.academic-entry { gap: 12px; }
+.academic-path dd { font-size: .92rem; }
+.interest-card { min-height: 0; }
+.interest-card .interest-level { margin-top: 18px; }
+.interest-card h3 { font-weight: 400; font-size: 1.55rem; }
+.work-image img { object-fit: contain; background: #fff; }
+.work-image { border-bottom: 1px solid var(--color-border); }
+.work-copy h3 { font-size: 1.5rem; }
+.publication-list { border-top: 1px solid var(--color-border); }
+.publication-row { display:grid; grid-template-columns: 90px minmax(0,1fr) auto; gap: 20px; align-items: baseline; padding: 22px 0; border-bottom:1px solid var(--color-border); }
+.publication-row h3 { margin: 0 0 5px; font-size: 1.35rem; }
+.publication-row p { margin: 0; color: var(--color-muted); font-size: .9rem; }
+.publication-row > a { white-space: nowrap; }
+@media(max-width:700px){.hero{grid-template-columns:1fr}.hero-copy{order:0}.hero-portrait{width:min(85%,340px)}.publication-row{grid-template-columns:1fr;gap:5px}.publication-row > a{white-space:normal}}
 

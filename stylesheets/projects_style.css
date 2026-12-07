@@ -93,7 +93,7 @@
   background: var(--color-accent-strong);
   background-image:
     radial-gradient(circle at 95% 0%, rgba(255, 255, 255, 0.12), transparent 16rem),
-    linear-gradient(145deg, #383148, var(--color-accent-strong));
+    linear-gradient(145deg, #26342f, var(--color-accent-strong));
   border: 1px solid rgba(255, 255, 255, 0.1);
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow-md);
@@ -102,7 +102,7 @@
 
 .focus-card__label {
   margin-bottom: var(--spacing-md);
-  color: #d8d1ef;
+  color: #dce8dc;
   font-family: var(--font-heading);
   font-size: 0.75rem;
   font-weight: 700;
@@ -162,7 +162,7 @@
 }
 
 .current-card:hover {
-  border-color: #c8bedd;
+  border-color: #a2b7a8;
   box-shadow: var(--shadow-md);
   transform: translateY(-3px);
 }
@@ -244,7 +244,7 @@
 }
 
 .project-card:hover {
-  border-color: #c8bedd;
+  border-color: #a2b7a8;
   box-shadow: var(--shadow-md);
   transform: translateY(-3px);
 }
@@ -419,7 +419,7 @@
   background: var(--color-accent-strong);
   background-image:
     radial-gradient(circle at 80% 0%, rgba(255, 255, 255, 0.1), transparent 28rem),
-    linear-gradient(120deg, #383148, var(--color-accent-strong));
+    linear-gradient(120deg, #26342f, var(--color-accent-strong));
 }
 
 .contact-callout__inner {
@@ -427,7 +427,7 @@
 }
 
 .contact-callout .eyebrow {
-  color: #d8d1ef;
+  color: #dce8dc;
 }
 
 .contact-callout h2 {
@@ -576,3 +576,5 @@
 
 
 
+
+.projects-hero h1 { font-weight:400; }.current-card h3,.project-card h3 { font-weight:400; }.focus-card { background-image:none; }.status-badge { border-radius:4px; }.project-card img { object-fit:contain; }
